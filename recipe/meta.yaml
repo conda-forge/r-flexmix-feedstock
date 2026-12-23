@@ -3,7 +3,7 @@
 
 package:
   name: r-flexmix
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4198437d875fbabbfa52e23612e617448638171b0a3880b798bce985e20726e8
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
